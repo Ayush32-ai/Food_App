@@ -1,0 +1,7 @@
+## This file should be copied to local.properties and configured with your SDK path
+## DO NOT commit local.properties to version control
+
+sdk.dir=C\:\\Users\\YourUsername\\AppData\\Local\\Android\\Sdk
+
+# Or for Mac/Linux:
+# sdk.dir=/Users/YourUsername/Library/Android/sdk

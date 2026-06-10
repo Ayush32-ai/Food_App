@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FoodieAI</string>
+    <string name="search_hint">Search for dishes, restaurants…</string>
+    <string name="home">Home</string>
+    <string name="search">Search</string>
+    <string name="group_order">Group Order</string>
+    <string name="profile">Profile</string>
+</resources>
