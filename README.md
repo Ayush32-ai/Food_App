@@ -1,208 +1,274 @@
-# FoodieAI - Advanced Food Delivery App 🍕
+# FoodieAI - Advanced Food Delivery App
 
-A professional Zomato-like Android application built with Kotlin, featuring cutting-edge AI capabilities and modern architecture.
+FoodieAI is a modern Android food delivery application built using Kotlin. It is designed to provide a smarter food ordering experience through AI-powered features, personalized recommendations, group ordering, and intelligent restaurant discovery.
 
-## 🌟 Key Features
+The application combines modern Android development practices with AI-driven functionality to make food discovery and ordering more convenient.
 
-### 1. **Order Together** - Group Ordering
-- Create shared food carts with friends
-- Multiple people can add items simultaneously
-- Automatic bill splitting
-- Synchronized delivery scheduling
-- Shareable order links
+## Key Features
 
-### 2. **Real-Time Crowd & Noise Levels**
-- Live restaurant occupancy predictions
-- Crowd level indicators: Quiet, Moderate, Busy, Very Crowded
-- Powered by check-ins, bookings, and delivery volume data
+### 1. Order Together - Group Ordering
 
-### 3. **Personalized Health Impact Score**
-- AI-powered nutrition estimation for every dish
-- Comprehensive metrics: Calories, Protein, Carbs, Fat
-- Health score (0-100) based on user goals
-- Goal types: Weight Loss, Muscle Gain, Maintain, Balanced Diet
+- Create shared food carts with friends.
+- Allow multiple users to add items simultaneously.
+- Automatic bill splitting.
+- Synchronized delivery scheduling.
+- Shareable order links.
 
-### 4. **Dish-Level Ratings**
-- Individual ratings for each dish, not just restaurants
-- NLP-powered sentiment analysis from reviews
-- Fraud detection for trusted reviews
-- Helpful vote system
+### 2. Real-Time Crowd and Noise Levels
 
-### 5. **Smart Natural Language Search**
-- Query examples:
-  - "₹250, spicy vegetarian, 25 min delivery"
-  - "Healthy low calorie dinner under ₹400"
-  - "Best pizza with extra cheese near me"
-- AI parses budget, cuisine, spice level, time constraints
-- Context-aware results
+- Live restaurant occupancy predictions.
+- Crowd level indicators: Quiet, Moderate, Busy, and Very Crowded.
+- Crowd estimation based on check-ins, bookings, and delivery volume data.
 
-### 6. **Hyper-Personalized AI Recommendations**
-- Learns meal timings and patterns
-- Budget-aware suggestions
-- Cuisine cycle analysis
-- Weather-based recommendations
-- Time-of-day preferences
+### 3. Personalized Health Impact Score
 
-## 🏗️ Architecture
+- AI-powered nutrition estimation for individual dishes.
+- Nutritional information including calories, protein, carbohydrates, and fat.
+- Health score ranging from 0 to 100 based on user goals.
+- Support for different health goals:
+  - Weight Loss
+  - Muscle Gain
+  - Maintain Weight
+  - Balanced Diet
 
-**Clean Architecture** with three layers:
-- **Presentation Layer**: Jetpack Compose UI + ViewModels
-- **Domain Layer**: Business logic and models
-- **Data Layer**: Repositories, API services, DTOs
+### 4. Dish-Level Ratings
 
-### Tech Stack
-- **Language**: Kotlin
-- **UI**: Jetpack Compose + Material 3
-- **Architecture**: MVVM + Clean Architecture
-- **DI**: Hilt (Dagger)
-- **Networking**: Retrofit + OkHttp
-- **Async**: Kotlin Coroutines + Flow
-- **Image Loading**: Coil
-- **Database**: Room (for offline support)
-- **Location**: Google Play Services
+- Individual ratings for dishes rather than only restaurant-level ratings.
+- NLP-powered sentiment analysis of customer reviews.
+- Fraud detection for improving review reliability.
+- Helpful vote system for user reviews.
 
-## 📦 Project Structure
+### 5. Smart Natural Language Search
 
-```
+Search for food using natural language queries.
+
+Examples:
+
+- "₹250, spicy vegetarian, 25 min delivery"
+- "Healthy low calorie dinner under ₹400"
+- "Best pizza with extra cheese near me"
+
+Features include:
+
+- AI-powered query understanding.
+- Budget and cuisine detection.
+- Spice level recognition.
+- Delivery time constraints.
+- Context-aware search results.
+
+### 6. Hyper-Personalized AI Recommendations
+
+- Learns meal timings and ordering patterns.
+- Budget-aware food suggestions.
+- Cuisine preference analysis.
+- Weather-based recommendations.
+- Time-of-day preferences.
+
+## Architecture
+
+The application follows Clean Architecture principles with three main layers.
+
+### Presentation Layer
+
+- Jetpack Compose UI.
+- ViewModels.
+- Screen-level UI components.
+- Navigation.
+
+### Domain Layer
+
+- Business logic.
+- Domain models.
+- Application use cases.
+
+### Data Layer
+
+- Repository implementations.
+- API services.
+- Data Transfer Objects (DTOs).
+- Data management.
+
+## Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Language | Kotlin |
+| UI | Jetpack Compose |
+| Design System | Material 3 |
+| Architecture | MVVM + Clean Architecture |
+| Dependency Injection | Hilt (Dagger) |
+| Networking | Retrofit + OkHttp |
+| Asynchronous Programming | Kotlin Coroutines + Flow |
+| Image Loading | Coil |
+| Database | Room |
+| Location Services | Google Play Services |
+
+## Project Structure
+
+```text
 app/
 ├── data/
-│   ├── api/           # Retrofit API services
-│   ├── dto/           # Data Transfer Objects
-│   └── repository/    # Repository implementations
+│   ├── api/              # Retrofit API services
+│   ├── dto/              # Data Transfer Objects
+│   └── repository/       # Repository implementations
+│
 ├── domain/
-│   └── model/         # Business models
+│   └── model/            # Business models
+│
 ├── presentation/
-│   ├── home/          # Home screen
-│   ├── search/        # Smart search
-│   ├── grouporder/    # Group ordering
-│   ├── profile/       # User profile
-│   ├── navigation/    # Navigation graph
-│   └── theme/         # Material theme
-├── di/                # Dependency Injection
-└── util/              # Utilities
+│   ├── home/             # Home screen
+│   ├── search/           # Smart search
+│   ├── grouporder/       # Group ordering
+│   ├── profile/          # User profile
+│   ├── navigation/       # Navigation graph
+│   └── theme/            # Material theme
+│
+├── di/                   # Dependency Injection
+└── util/                 # Utility classes
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
-- Android Studio Hedgehog or later
-- JDK 17
-- Android SDK 34
-- Minimum SDK 24 (Android 7.0+)
 
-### Setup
+Make sure the following tools are installed:
 
-1. **Clone the repository**
+- Android Studio Hedgehog or later.
+- JDK 17.
+- Android SDK 34.
+- Minimum SDK 24 (Android 7.0 or later).
+
+### Installation
+
+**1. Clone the Repository**
+
 ```bash
 git clone https://github.com/yourusername/foodieai.git
+```
+
+Navigate to the project directory:
+
+```bash
 cd foodieai
 ```
 
-2. **Configure local.properties**
+**2. Configure local.properties**
+
+Configure your Android SDK path in the `local.properties` file:
+
 ```properties
 sdk.dir=/path/to/your/Android/Sdk
 ```
 
-3. **Backend API Configuration**
-Update `BASE_URL` in `app/src/main/java/com/foodieai/app/di/NetworkModule.kt`:
+**3. Configure Backend API**
+
+Update the `BASE_URL` in:
+
+`app/src/main/java/com/foodieai/app/di/NetworkModule.kt`
+
 ```kotlin
 private const val BASE_URL = "https://your-api-endpoint.com/v1/"
 ```
 
-4. **Build and Run**
+Replace the placeholder URL with the actual backend API endpoint.
+
+**4. Build the Application**
+
+Run the following command:
+
 ```bash
 ./gradlew assembleDebug
 ```
 
-Or open in Android Studio and click Run ▶️
+Alternatively, open the project in Android Studio, allow Gradle synchronization, and run the application on an Android emulator or physical device.
 
-## 🔌 API Integration
+## API Integration
 
-The app expects a REST API with the following endpoints:
+The application is designed to communicate with REST APIs for restaurant discovery, food search, recommendations, group ordering, and nutritional analysis.
 
 ### Restaurants
-- `GET /restaurants` - Get nearby restaurants
-- `GET /restaurants/{id}` - Get restaurant details
-- `GET /restaurants/{id}/menu` - Get restaurant menu
-- `GET /restaurants/{id}/crowd-level` - Get real-time crowd data
 
-### Search
-- `POST /search/smart` - AI-powered natural language search
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/restaurants` | Get nearby restaurants |
+| GET | `/restaurants/{id}` | Get restaurant details |
+| GET | `/restaurants/{id}/menu` | Get restaurant menu |
+| GET | `/restaurants/{id}/crowd-level` | Get restaurant crowd information |
+
+### Smart Search
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/search/smart` | AI-powered natural language search |
 
 ### Recommendations
-- `GET /recommendations` - Get personalized recommendations
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/recommendations` | Get personalized food recommendations |
 
 ### Group Orders
-- `POST /group-orders` - Create group order
-- `GET /group-orders/{id}` - Get group order details
-- `PUT /group-orders/{id}/items` - Add items to group order
 
-### Nutrition & Health
-- `POST /nutrition/analyze` - Analyze dish nutrition
-- `POST /health-score` - Calculate health score
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/group-orders` | Create a group order |
+| GET | `/group-orders/{id}` | Get group order details |
+| PUT | `/group-orders/{id}/items` | Add items to a group order |
 
-See API documentation in `docs/api.md` for detailed schemas.
+### Nutrition and Health
 
-## 🎨 Design System
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/nutrition/analyze` | Analyze dish nutrition |
+| POST | `/health-score` | Calculate personalized health score |
+
+For detailed API request and response structures, refer to `docs/api.md` if available.
+
+## Design System
 
 ### Colors
-- **Primary**: #E23744 (Zomato Red)
-- **Secondary**: #1C1C1C (Dark Gray)
-- **Accent**: #FFD700 (Gold)
-- **Success**: #4CAF50 (Green)
-- **Error**: #E23744 (Red)
+
+| Color | Hex Code | Purpose |
+|---|---|---|
+| Primary | `#E23744` | Primary application color |
+| Secondary | `#1C1C1C` | Dark gray |
+| Accent | `#FFD700` | Accent elements |
+| Success | `#4CAF50` | Success indicators |
+| Error | `#E23744` | Error indicators |
 
 ### Typography
-- Material 3 typography system
-- Font: System Default (Roboto)
 
-### Components
-- Material 3 components throughout
-- Custom cards with rounded corners (12dp)
-- Elevated surfaces with subtle shadows
+- Material 3 typography system.
+- System default Roboto font.
 
-## 🧪 Testing
+### UI Components
 
-Run unit tests:
+- Material 3 components.
+- Custom cards with rounded corners.
+- Consistent spacing and layouts.
+- Elevated surfaces with subtle shadows.
+
+## Testing
+
+### Unit Tests
+
+Run unit tests using:
+
 ```bash
 ./gradlew test
 ```
 
-Run instrumentation tests:
+### Instrumentation Tests
+
+Run Android instrumentation tests using:
+
 ```bash
 ./gradlew connectedAndroidTest
 ```
 
-## 📱 Screenshots
 
-[Add screenshots here]
 
-## 🤝 Contributing
+## Author
 
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+**Ayush**
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 👥 Authors
-
-- Your Name - *Initial work*
-
-## 🙏 Acknowledgments
-
-- Inspired by Zomato's innovative food delivery platform
-- Material Design 3 guidelines
-- Android Jetpack libraries
-
-## 📞 Support
-
-For support, email support@foodieai.com or open an issue in the repository.
-
----
-
-**Built with ❤️ and Kotlin**
